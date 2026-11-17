@@ -344,7 +344,7 @@ skills:
     keywords: [TypeScript, React, Next.js, React Native, Expo, Flutter, SwiftUI, Rust / Tauri, TanStack Query, Redux Toolkit, Tailwind / NativeWind, Mantine UI]
   - id: backend
     name: { fr: Back-end, en: Back-end }
-    keywords: [Node.js, NestJS, Express, PHP, Python, "Java (Spring, Vaadin)", .NET (ASP.NET Core), REST, GraphQL, OpenAPI, RabbitMQ, Pub/Sub, PostgreSQL, MySQL, Prisma, SQLite]
+    keywords: [Node.js, NestJS, Express, PHP, Python, "Java (Spring, Vaadin)", ".NET (ASP.NET Core)", REST, GraphQL, OpenAPI, RabbitMQ, Pub/Sub, PostgreSQL, MySQL, Prisma, SQLite]
   - id: cms
     name: { fr: CMS et e-commerce, en: CMS and e-commerce }
     keywords: [Sitecore XP / SXA, Payload CMS, WordPress, PrestaShop]
